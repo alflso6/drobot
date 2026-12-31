@@ -1,0 +1,12 @@
+## Title : m0609_task_20261231_114224
+## Time : 2026-12-31 11:43:07
+
+
+set_singular_handling(DR_AVOID)
+set_velj(60.0)
+set_accj(100.0)
+set_velx(250.0, 80.625, DR_OFF)
+set_accx(1000.0, 322.5)
+gLoop114307853 = 0
+while gLoop114307853 < 1:
+    gLoop114307853 = gLoop114307853 + 1
